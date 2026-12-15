@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Nyxorz. Explore. Learn. Automate. Build. Tech Explorer, Self-Taught Programmer, Automation Enthusiast." width="760" />
+<img src="./assets/header.svg" alt="Nyxorz. Nyxorz Lab: Bikin kerja lebih simpel." width="760" />
 
 <br />
 
@@ -12,6 +12,8 @@
 ### 01 / About
 
 I'm **Nyxorz**, a self-taught programming learner exploring technology through code, small experiments, and practical automation.
+
+**Nyxorz Lab** is where I build small apps and practical automation tools.
 
 ### 02 / What I'm exploring
 
