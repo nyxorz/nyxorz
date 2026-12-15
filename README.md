@@ -5,8 +5,7 @@
 
 <br />
 
-[![GitHub: nyxorz](https://img.shields.io/badge/GitHub-nyxorz-15253A?style=flat-square&logo=github&logoColor=93C5FD)](https://github.com/nyxorz)
-![Always learning](https://img.shields.io/badge/Status-Always_Learning-15253A?style=flat-square&logoColor=93C5FD)
+<sub><a href="https://github.com/nyxorz">@nyxorz</a> · Always learning</sub>
 
 </div>
 
@@ -19,7 +18,8 @@ I'm **Nyxorz**, a self-taught programming learner exploring technology through c
 ### 02 / What I'm exploring
 
 <div align="center">
-  <img src="./assets/exploring.svg" alt="Explore technology and ideas; learn Python and web; automate useful workflows; build CLI experiments." width="600" />
+  <a href="./assets/exploring-kobalt.svg#gh-light-mode-only"><img src="./assets/exploring-kobalt.svg" alt="Explore technology &amp; ideas; learn Python &amp; web; automate useful workflows; build CLI experiments." width="760" /></a>
+  <a href="./assets/exploring-kobalt-dark.svg#gh-dark-mode-only"><img src="./assets/exploring-kobalt-dark.svg" alt="Explore technology &amp; ideas; learn Python &amp; web; automate useful workflows; build CLI experiments." width="760" /></a>
 </div>
 
 ### 03 / Mindset
