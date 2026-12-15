@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Nyxorz. Nyxorz Labs: Bikin kerja lebih simpel." width="760" />
+<a href="./assets/header.svg#gh-light-mode-only"><img src="./assets/header.svg" alt="Nyxorz. Nyxorz Labs: Bikin kerja lebih simpel." width="760" /></a>
+<a href="./assets/header-dark.svg#gh-dark-mode-only"><img src="./assets/header-dark.svg" alt="Nyxorz. Nyxorz Labs: Bikin kerja lebih simpel." width="760" /></a>
 
 <br />
 
